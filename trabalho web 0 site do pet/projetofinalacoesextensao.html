@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html> 
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap">
+
+        <style>
+            .bloco{
+                background-color: rgb(231, 229, 229);
+                height: 450px;
+                width: 100%;
+                border-radius: 50px;
+                margin-top: 50px;
+                display: flex;
+                align-items: top;
+                overflow-x: auto;
+                overflow-y: hidden;
+                white-space: nowrap;
+                gap: 40px;
+                padding: 20px;
+            }
+            .imgcards{
+                height: 225px;
+                border-radius: 16px;
+                width: 300px;
+            }
+            .subcards{
+                font-family:'Roboto', sans-serif;
+                font-size: 25px;
+                color: rgb(2, 2, 71);
+                margin-top: 5px;
+                margin-left: 15px;
+            }
+            .minsubc{
+                font-family:'Roboto', sans-serif;
+                font-size: 12px;
+                color: rgb(2, 2, 71);
+                margin-top: 5px;
+                margin-left: 15px; 
+                overflow-wrap: break-word;
+                word-break: break-word;
+            }
+            .cards{
+                height: 430px;
+                width: 300px;
+                border-radius: 20px;
+                background-color: white;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                display: inline-block;
+                flex-direction: column;
+            }
+            #cabecalho a{
+                color: whitesmoke;
+                text-decoration: none;
+                padding-left: 20px;
+            }
+            #cabecalho{
+                padding-left: 250px;
+            }
+            h1{
+                background-color: black;
+                height: 100px;
+                width: 1600px;
+                margin: 0;
+                color: rgb(251, 252, 253);
+                font-family: 'Montserrat', sans-serif;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                padding-left: 10px;
+                font-size: 20px;
+            }   
+            h2{
+                font-size: 45px;
+                margin-left: 40px;
+                font-family: 'Roboto';
+                color: rgb(2, 2, 71);
+                z-index: 20;
+                margin-top: 700px;
+            }
+            .frase{
+                font-family: 'Playfair Display';
+                font-size: 65px;
+                margin-top: 68px;
+                margin-left: 230px;
+                z-index: 10;
+                color: white;
+            }
+            #bloco2{
+                display: flex;
+            }
+            #pessoalp{
+                width: 1200px;
+                margin-top: 20px;
+                margin-left: 150px;
+                border-radius: 50px;
+                position: absolute;
+            }
+            h3{
+                font-family: 'Roboto';
+                color: rgb(2, 2, 71);
+                font-size: 18px;
+                margin-left: 75px;
+                margin-right: 600px;
+            }            
+            body{
+                background-color: rgb(231, 229, 229);
+                margin: 0;
+            }
+            h1 img{
+                height: 90px;
+            }
+            #imgpet{
+                margin-top: 100px;
+                height: 330px;
+                width: 440px;
+                border-radius: 10px;
+                margin-left: 100px;
+            }
+            .elipse{
+                margin-top: 80px;
+                background-color: rgb(2, 2, 71);
+                width: 300px;
+                height: 75px;
+                border-radius: 80px;
+                margin-left: 0px;
+            }
+            .elitxt{
+                font-family: 'Playfair Display';
+                margin-top: 10px;
+                font-size: 40px;
+                margin-left: 75px;
+                z-index: 10;
+                color: white;
+            }
+            .cards p {
+                display: -webkit-box;
+                -webkit-line-clamp: 4;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .btn{
+                text-decoration: none;
+                margin-left: 500px;
+                width: 400px;
+                background-color: rgb(2, 2, 71);
+                height: 50px;
+                position: absolute;
+                border-radius: 15px;
+                margin-top: 50px;
+                transition: 0.3s;
+            }
+            #eli2{
+                margin-top: 200px;
+                position: absolute;
+            }
+            .btn p{
+                font-family: 'Playfair Display';
+                color: white;
+                font-size: 24px;
+                margin-top: 8px;
+                margin-left: 80px;
+            }
+            #bloco3{
+                margin-top: 350px;
+            }
+            .elitxt2{
+                margin-top: 200px;
+                font-size: 35px;
+                margin-left: 40px;
+                font-family: 'Roboto';
+                color: rgb(2, 2, 71);
+                font-weight: 600;
+            }
+            .cardsprog{
+                background-color:rgb(231, 229, 229);
+                height: 200px;
+                width: 1300px;
+                margin-top: 0px;
+                margin-left: 100px;
+                align-items: top;
+                display: flex;
+            }
+            .cardsprogc{
+                background-color: white;
+                height: 170px;
+                width: 550px;
+                margin-left: 80px;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                border-radius: 15px;
+                display: flex;
+                align-items: center;
+            }
+            .imgcpr{
+                height: 170px;
+                border-radius: 15px;
+            }
+            .titlecpr{
+                font-family: 'Roboto';
+                font-weight: 700;
+                color: rgb(2, 2, 71);
+                font-size: 16px;
+                margin-bottom: 150px;
+                margin-left: 215px;
+                position: absolute;
+            }
+            .titlecprz{
+                font-size: 12px;
+                color: gray;
+                font-family: Arial, Helvetica, sans-serif;
+                margin-left: 20px;
+                margin-bottom: 80px;
+            }
+            .titlecpr2{
+                font-family: 'Roboto';
+                font-weight: 700;
+                color: black;
+                font-size: 16px;
+                margin-top: 150px;
+                margin-left: 215px;
+                position: absolute;
+            }
+            .cbldoc{
+                height: 250px;
+                width: 1400px;
+                background-color: rgb(231, 229, 229);
+                margin-bottom: 200px;
+                margin-left: 80px;
+                align-items: top;
+                display: flex;
+                padding: 20px;
+            }
+            .clbdocs{
+                background-color: white;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                width: 300px;
+                height: 200px;
+                margin-left: 30px;
+                border-radius: 15px;
+            }
+            .titledoc{
+                font-family: 'Roboto';
+                font-weight: 700;
+                color: rgb(2, 2, 71);
+                font-size: 16px;
+                margin-top: 120px;
+                margin-left: 70px;
+                position: absolute;
+            }
+            .titledoc2{
+                font-family: 'Roboto';
+                font-weight: 700;
+                color: rgb(2, 2, 71);
+                font-size: 16px;
+                margin-left: 100px;
+            }
+            /* FAQ */
+            .faq{
+                background: white;
+                width: 80%;
+                margin: 0 auto;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                margin-bottom: 80px;
+            }
+            .faq h2{
+                font-size: 35px;
+                margin-top: 0;
+            }
+            .faq-item{
+                margin-top: 20px;
+            }
+            .faq-item p{
+                font-family: 'Roboto';
+                font-size: 18px;
+            }
+            /* Footer */
+            footer{
+                background-color: black;
+                color: white;
+                text-align: center;
+                padding: 20px;
+                font-family: 'Roboto';
+                width: 1600px;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <h1>    
+        <img src="imagens/logo-removebg.png">
+        UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO
+        <div id="cabecalho"> <a href="#">CURSOS</a> <a href="#">EDITAIS</a> <a href="#">PROJETOS</a> <a href="#">CALENDARIO</a></div>
+        </h1>
+        <div id="bloco2">
+        <span class="frase">Extensão que conecta e transforma</span>
+        <img src="imagens/pessoalpet.jpeg" id="pessoalp">
+        </div>
+        <h2> O que é uma Ação de Extensão?</h2>
+        <h3> Uma ação de extensão é uma atividade desenvolvida pela universidade em parceria com a comunidade. Ela conecta o 
+            conhecimento acadêmico com as necessidades da sociedade, promovendo troca, aprendizado e impacto social. Pode acontecer por meio de 
+            projetos, cursos, eventos, oficinas, serviços ou programas contínuos, sempre buscando aproximar a instituição 
+            do público externo.</h3>
+        <div id="eli1" class="elipse">
+            <p class="elitxt">Projetos</p>
+        </div>
+        <div class="bloco"> 
+            <div class="cards"> 
+                <img src="imagens/agrotech.jpg" class="imgcards">
+                <p class="subcards">AgroTech Comunitário</p>
+                <p class="minsubc">Área: Ciência e tecnologia</p>
+                <p class="minsubc">Projeto que oferece oficinas e consultoria para pequenos produtores rurais da região do Seropédica </p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/saude-comunidade.jpg" class="imgcards">
+                <p class="subcards">Saúde na Comunidade</p>
+                <p class="minsubc">Área: Saúde</p>
+                <p class="minsubc">Projeto que realiza campanhas de prevenção e orientação em bairros próximos à UFRRJ.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/inclusao-digital.jpeg" class="imgcards">
+                <p class="subcards">Inclusão Digital Universitária</p>
+                <p class="minsubc">Área: Educação e Tecnologia</p>
+                <p class="minsubc">Alfabetização digital de idosos e jovens em comunidades carentes.</p>    
+            </div>
+            <div class="cards"> 
+                <img src="imagens/Cinema-Ambiental.webp" class="imgcards">
+                <p class="subcards">Cinema e Educação Ambiental</p>
+                <p class="minsubc">Área: Cultura e Meio Ambiente</p>
+                <p class="minsubc">Sessões de cinema ao ar livre seguidas de debates sobre sustentabilidade.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/ufrrj-voluntaria.jpg" class="imgcards">
+                <p class="subcards">UFRRJ Voluntária</p>
+                <p class="minsubc">Área: Serviço Comunitário</p>
+                <p class="minsubc">Programa que conecta estudantes voluntários a instituições sociais.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/lingua-em-movimento.jpeg" class="imgcards">
+                <p class="subcards">Língua em Movimento</p>
+                <p class="minsubc">Área: Educação e Cultura</p>
+                <p class="minsubc">Reforço em língua portuguesa para estudantes da rede pública.</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn"><p>Ver todos os projetos</p></a>
+
+        <div id="eli2" class="elipse"><p class="elitxt">Eventos</p></div>
+
+        <div class="bloco" id="bloco3"> 
+            <div class="cards"> 
+                <img src="imagens/Hackathon-social.webp" class="imgcards">
+                <p class="subcards">Hackathon e Soluções Sociais</p>
+                <p class="minsubc">Público-alvo: estudantes e comunidade</p>
+                <p class="minsubc">Maratona de programação para resolver problemas reais.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/roda_de_conversaca.jpeg" class="imgcards">
+                <p class="subcards">Roda de Conversa: Saúde Mental</p>
+                <p class="minsubc">Promover acolhimento e estratégias de autocuidado.</p>
+                <p class="minsubc">Discussão sobre ansiedade, estresse e apoio psicológico.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/comunicacao_assertiva.webp" class="imgcards">
+                <p class="subcards">Oficina de Comunicação Assertiva</p>
+                <p class="minsubc">Desenvolvimento socioemocional</p>
+                <p class="minsubc">Técnicas práticas de expressão e resolução de conflitos.</p>    
+            </div>
+            <div class="cards"> 
+                <img src="imagens/workshop.jpg" class="imgcards">
+                <p class="subcards">Workshop de Empreendedorismo</p>
+                <p class="minsubc">Espírito empreendedor</p>
+                <p class="minsubc">Criação de negócios e apresentação de pitches.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/liderenca.png" class="imgcards">
+                <p class="subcards">Oficina de Liderança</p>
+                <p class="minsubc">Preparação para funções de supervisão</p>
+                <p class="minsubc">Habilidades de liderança e motivação.</p>
+            </div>
+            <div class="cards"> 
+                <img src="imagens/juventude.png" class="imgcards">
+                <p class="subcards">Mostra Cultural Juventude Rural</p>
+                <p class="minsubc">Público-alvo: jovens rurais</p>
+                <p class="minsubc">Apresentações artísticas e debates sobre identidade rural.</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn"><p>Ver todos os eventos</p></a>
+
+        <p class="elitxt2">Programas Contínuos</p>
+
+        <div class="cardsprog"> 
+            <div class="cardsprogc">
+                <img src="imagens/plantao-psi.jpg" class="imgcpr"> 
+                <p class="titlecpr">Plantão Psicológico Comunitário</p> 
+                <p class="titlecprz">Atendimento inicial e encaminhamentos realizados por estagiários.</p>
+                <p class="titlecpr2">Docentes: Dr. Fulano, Me. Ciclano</p>
+            </div>
+
+            <div class="cardsprogc"> 
+                <img src="imagens/reforco-escolar.jpeg" class="imgcpr"> 
+                <p class="titlecpr">Programas de Reforço Escolar</p> 
+                <p class="titlecprz">Atividades contínuas para estudantes da rede pública.</p>
+                <p class="titlecpr2">Docentes: Dr. Fulano, Me. Ciclano</p>
+            </div>
+        </div>
+
+        <p class="elitxt2" style="margin-top: 100px;">Equipe</p>
+
+        <div class="cbldoc">
+            <div class="clbdocs"><p class="titledoc2">Coordenador</p> <p class="titledoc">Prof. Dr. Thiago Cruz</p></div>
+            <div class="clbdocs"><p class="titledoc2">Orientadora</p> <p class="titledoc">Profa. Dra. Beltrana</p></div>
+            <div class="clbdocs"><p class="titledoc2">Voluntário</p> <p class="titledoc">Aluno: Cicrano da Silva</p></div>
+            <div class="clbdocs"><p class="titledoc2">Voluntário</p> <p class="titledoc">Aluno: Fulano de Tal</p></div>
+        </div>
+
+        <!-- FAQ ADICIONADO -->
+        <div class="faq">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+
+            <div class="faq-item">
+                <h3>Quem pode participar das ações de extensão?</h3>
+                <p>Qualquer pessoa da comunidade, além de estudantes, professores e técnicos da universidade.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>As atividades possuem certificado?</h3>
+                <p>Sim, a maioria das ações oferece certificado de participação ou voluntariado.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Como entro em contato para participar?</h3>
+                <p>Você pode procurar a coordenação de extensão da UFRRJ ou acessar os links oficiais disponíveis no site.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>As ações são gratuitas?</h3>
+                <p>Sim, todas as atividades de extensão oferecidas pela UFRRJ são totalmente gratuitas.</p>
+            </div>
+        </div>
+
+        <!-- FOOTER ADICIONADO -->
+        <footer>
+            Site-modelo, fictício para o trabalho de Web 0
+        </footer>
+
+    </body>
+
+</html>
